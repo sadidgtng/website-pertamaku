@@ -7,4 +7,4 @@ tombolWarna.addEventListener("click", function () {
  index = (index + 1) % daftarWarna.length;
  document.body.style.backgroundColor = daftarWarna[index];
  pesan.textContent = "Tombol sudah diklik " + (index + 1) + " kali.";
-  });
+ });
